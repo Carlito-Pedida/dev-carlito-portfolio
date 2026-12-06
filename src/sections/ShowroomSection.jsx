@@ -51,7 +51,7 @@ const ShowroomSection = () => {
           <div ref={rydeRef} className="first-project-wrapper">
             <div className="image-wrapper p-5 bg-[#e1afa1] rounded-2xl">
               <a
-                href="https://rometelemed.com/"
+                href="https://rome-telemed-client.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="image-wrapper relative group w-fit"
