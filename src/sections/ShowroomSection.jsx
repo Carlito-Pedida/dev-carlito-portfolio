@@ -69,7 +69,7 @@ const ShowroomSection = () => {
               </a>
             </div>
             <div className="text-content">
-              <a href="https://rometelemed.com/" target="_blank">
+              <a href="https://rome-telemed-client.vercel.app/" target="_blank">
                 <h2 className="hover:text-[#91a5ff] hover:underline mb-2">
                   On-demand Virtual Healthcare Services{" "}
                 </h2>
